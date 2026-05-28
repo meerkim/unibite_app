@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "871093244118",
+    "project_id": "unibite-3f129",
+    "storage_bucket": "unibite-3f129.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871093244118:android:487aecaac2c0d49304b977",
+        "android_client_info": {
+          "package_name": "com.company.unibite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBuS78piOvcyr7U6QrP5RP7M5zZn9_2oE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871093244118:android:029c0f01ef775dc504b977",
+        "android_client_info": {
+          "package_name": "com.company.unibite_app3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBuS78piOvcyr7U6QrP5RP7M5zZn9_2oE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
